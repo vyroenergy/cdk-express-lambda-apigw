@@ -1,0 +1,9 @@
+# Secret scan config for gitleaks, used by .github/workflows/secret-scan.yml.
+# Guide: https://github.com/vyroenergy/core/blob/master/docs/guides/secret-scanning.md
+title = "cdk-express-lambda-apigw secret scan"
+
+[extend]
+useDefault = true
+
+# Add a narrow [[allowlists]] entry, with a description saying why, for a
+# placeholder that trips a rule. Never for a real secret.
