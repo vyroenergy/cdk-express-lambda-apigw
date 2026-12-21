@@ -19,7 +19,7 @@ export class ApiStack extends Stack {
     const codeDirectory = path.join(__dirname, "../../api");
     const handler = new NodejsFunction(this, `${props.system}-api`, {
       functionName: `${props.system}-api`.slice(0, 64),
-      runtime: Runtime.NODEJS_20_X,
+      runtime: Runtime.NODEJS_24_X,
       entry: path.join(codeDirectory, "src/app-lambda.ts"),
       depsLockFilePath: path.join(__dirname, "../../pnpm-lock.yaml"),
     });
